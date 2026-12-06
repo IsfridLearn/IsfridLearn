@@ -1,21 +1,30 @@
-<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=160&color=0:E50920,55:171717,100:0D1117&section=header&text=ANDREI%20SANCHEZ&fontSize=38&fontColor=FFFFFF&fontAlignY=42&animation=fadeIn" alt="Animated red and black header" /><a href="https://github.com/IsfridLearn">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=2800&pause=900&color=E50920&center=true&vCenter=true&width=620&lines=Software+Developer;Building+useful+digital+experiences;Learning+by+building+real+projects" alt="Animated introduction" />
-</a><p>
+<div align="center"><p><sub>ISFRIDLEARN &nbsp; / &nbsp; SOFTWARE DEVELOPER</sub></p>Andrei Sanchez
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&duration=3000&pause=1000&color=E50920&center=true&vCenter=true&width=520&lines=Building+useful+digital+experiences;Turning+ideas+into+working+products;Always+learning+by+building" alt="Animated developer tagline" /><p>
   <a href="https://andreisanchez.vercel.app">Portfolio</a>
-  &nbsp;·&nbsp;
+  &nbsp;&nbsp;·&nbsp;&nbsp;
   <a href="https://github.com/IsfridLearn">GitHub</a>
-</p></div>About
-I'm a software developer interested in building practical digital products, exploring modern web technologies, and creating interfaces that feel clear and intuitive.
-Tech Stack
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/andrei-sanchez-96207b398/">LinkedIn</a>
+</p></div>PROFILE
+I'm a software developer interested in building practical digital products and thoughtful user experiences. I enjoy exploring modern web technologies, solving problems, and improving through hands-on projects.
+TOOLKIT
 <div align="center">
   <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,supabase,postgres,git,github,vercel&theme=dark" alt="Next.js, React, TypeScript, Tailwind CSS, Supabase, PostgreSQL, Git, GitHub, and Vercel" />
-</div>Selected Projects
-Project	Description
-DabaShare	An educational resource-sharing platform for students.
-ISFRID	A learning and assessment project.
-Isfridia	A manga and manhwa reading project.
-Personal Portfolio	A showcase of my development work and selected projects.
+</div>SELECTED WORK
+PROJECT	OVERVIEW
+DabaShare ↗	Educational resource-sharing platform for students.
+ISFRID ↗	Learning and assessment project.
+Isfridia ↗	Manga and manhwa reading project.
+Portfolio ↗	Selected development work and experiments.
 
 
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=E50920&section=footer" width="100%" alt="" /><sub>Building, learning, and improving — one project at a time.</sub>
+<div align="center"><sub>OPEN TO LEARNING · BUILDING · COLLABORATING</sub>
+
+<a href="https://www.linkedin.com/in/andrei-sanchez-96207b398/">Connect on LinkedIn</a>
+  ·  
+<a href="mailto:andreisanchez077@gmail.com">Email</a>
+
+
+
+<img src="https://capsule-render.vercel.app/api?type=rect&height=3&color=E50920&section=footer" width="100%" alt="" /><sub>Building, learning, and improving — one project at a time.</sub>
 </div>
